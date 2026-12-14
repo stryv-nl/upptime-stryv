@@ -1,7 +1,7 @@
 url: www.stryv.nl/health-litespeed.php
-status: up
-code: 200
-responseTime: 111
-lastUpdated: 2026-12-13T09:53:29.943Z
+status: down
+code: 301
+responseTime: 93
+lastUpdated: 2026-12-14T05:46:00.734Z
 startTime: 2025-10-22T18:45:21.478Z
 generator: Upptime <https://github.com/upptime/upptime>
